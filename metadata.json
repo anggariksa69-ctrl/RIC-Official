@@ -1,0 +1,6 @@
+{
+  "name": "ric.nfc",
+  "description": "Katalog resmi perangkat NFC dan hiburan digital dari ric.nfc — Google Review NFC & QR, WiFi Prank, dan Keychain NFC kustom dengan preview 3D interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
